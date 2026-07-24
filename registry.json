@@ -1,0 +1,42 @@
+{
+  "version": "1",
+  "owner": "fuzzyalej",
+  "items": [
+    {
+      "name": "diagon-alley",
+      "type": "plugin",
+      "visibility": "public",
+      "description": "This repo. Contains the design-extractor skill.",
+      "repo": "https://github.com/fuzzyalej/diagon-alley",
+      "marketplace": "diagon-alley",
+      "install": "/plugins install diagon-alley@diagon-alley"
+    },
+    {
+      "name": "openpowers",
+      "type": "plugin",
+      "visibility": "public",
+      "description": "Feature development workflow from idea to tagged delivery. Orchestrates openspec and superpowers with a paper trail.",
+      "repo": "https://github.com/fuzzyalej/openpowers",
+      "marketplace": "fuzzyalej-openpowers",
+      "install": "/plugins install openpowers@fuzzyalej-openpowers"
+    },
+    {
+      "name": "design-extractor",
+      "type": "skill",
+      "visibility": "public",
+      "description": "Reverse-engineers any website's design system into a structured DESIGN.md file.",
+      "repo": "https://github.com/fuzzyalej/design-extractor-skill",
+      "bundled_in": "diagon-alley",
+      "claude_ai_skill": "design-extractor.skill"
+    },
+    {
+      "name": "picasso",
+      "type": "plugin",
+      "visibility": "public",
+      "description": "Installs a design framework (brandbook, design system, tokens, demo screens) into any project and fights AI slop with baked-in taste, a warn-only lint hook, and an on-demand review.",
+      "repo": "https://github.com/fuzzyalej/picasso-design",
+      "marketplace": "diagon-alley",
+      "install": "/plugins install picasso@diagon-alley"
+    }
+  ]
+}

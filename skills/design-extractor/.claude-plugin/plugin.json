@@ -1,0 +1,12 @@
+{
+  "name": "design-extractor",
+  "description": "Reverse-engineers any website's design system into a structured DESIGN.md file.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AAN",
+    "email": "aan@mjolner.com"
+  },
+  "homepage": "https://github.com/fuzzyalej/diagon-alley",
+  "repository": "https://github.com/fuzzyalej/diagon-alley",
+  "license": "MIT"
+}
